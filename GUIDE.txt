@@ -1,0 +1,93 @@
+Razer THX Log Fix  ·  v0.1
+Unofficial utility for Windows x64 with .NET Framework 4.8
+English and German  ·  Unsigned executable  ·  MIT License
+
+WHAT THE UTILITY DOES
+
+On some standalone THX Spatial Audio installations, informational messages
+can accumulate in the local database. This utility filters a specific call
+in five known cached scripts. Warnings and errors can still be logged.
+Other disk activity may continue. This does not fix surround sound in Synapse.
+
+The reference setup used THX Spatial Audio 1.0.4.3 and RzAppEngine 1.14.0.0.
+The utility checks actual script contents and cache format. Check playback
+and your audio profiles after applying the fix.
+This project is independent of Razer and THX.
+
+CHOOSE YOUR LANGUAGE
+
+Open Settings → Display language and select Deutsch or English.
+If the interface is in German, open Einstellungen and select English.
+The change is immediate. THX can stay open.
+
+On first launch the utility uses German on German-language Windows systems
+and English otherwise. Your preference is stored in
+%LOCALAPPDATA%\THX-Log-Fix\Community\language.txt for your Windows account.
+Windows dialogs such as the folder picker may use your system language.
+Folder names stay the same so backups work in either language.
+The German guide is Anleitung.txt.
+
+FIRST RUN
+
+1. Extract the ZIP to a private, writable local folder. Run THX_Log_Fix.exe
+   as your normal user. Opening the window checks the status.
+2. If you see “Fix is active”, you need not apply it again. Once is usually
+   enough. Recheck after a Razer update or clearing the cache.
+3. Before making changes, quit THX Spatial Audio and 7.1 Surround Sound
+   from the system tray. Select Refresh and keep both apps closed.
+4. If all five original scripts are supported, select Apply fix. The tool
+   backs up and verifies them first. Stop if your version is unsupported.
+   Do not change files or hashes to force a match.
+5. Restart THX and test your output device, spatial audio and profiles.
+
+UNDO THE FILTER
+
+Quit the audio apps. Select Refresh, then Remove fix. The utility restores
+verified original scripts in the local cache. The app can rebuild compiled
+cache entries.
+
+If the fix is active, the utility checks the filter backup automatically
+once both audio apps have closed. Select Refresh if needed. Missing
+originals are imported from a matching earlier backup or recovered from
+known scripts in memory. Remove fix is available only after all five
+originals pass SHA-256 verification.
+
+Existing files stay unchanged. Select Retry to see any verification error.
+Keep your earlier backups. Automatic recovery applies to the filter only.
+Existing Community backups remain available.
+
+OPTIONAL LOG CLEANUP
+
+Filtering works without cleaning the database. Before making changes,
+consider saving a separate private backup via Database → Save a copy.
+Clean up removes historical logs, including past warnings and errors.
+The tool creates a new database, checks the retained entries and moves the
+original into a local backup. An interruption may require manual recovery.
+
+Restart THX and test your settings. If problems occur, close THX again.
+Under Backups, select the backup from before cleanup, verify it, then use
+Restore. This replaces the entire database, including sign-in data. The
+selected local backup becomes active. If there is a current database, it
+is backed up first. Only use Load external copy with your own trusted data.
+
+To free up disk space, use Move to drive to transfer a backup to a different
+drive, or Delete to remove it permanently. Keep a separate private copy.
+
+PRIVACY
+
+Filter backup      %LOCALAPPDATA%\THX-Log-Fix\Community\Filter
+Database backups   %LOCALAPPDATA%\THX-Log-Fix\Community\Sicherungen
+Diagnostics        LogFix.log next to the executable, may include local paths
+
+Databases can contain sign-in data. Never publish backups, logs, cached
+files or unredacted screenshots. For support, provide app versions, the
+affected component and a redacted error message. The utility sends no
+diagnostic data.
+
+LICENSE
+
+The utility and its documentation are available under the MIT License.
+Include the copyright and permission notices from LICENSE.txt with copies
+or substantial portions of the software. This license covers only this
+utility and its documentation. It does not grant rights to the software
+or trademarks of Razer or THX.

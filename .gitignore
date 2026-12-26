@@ -1,0 +1,27 @@
+# Build products, local tests and user data
+/out/
+/dist/
+**/fixture-*/
+**/demo-*/
+**/Sicherung*/
+**/THX-Kopie-*/
+**/THX-Vor*/
+**/Daten/
+**/CacheStorage/
+**/IndexedDB/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.log
+*.bak
+*.ldb
+*.tmp*
+*_0
+*_1
+index.txt
+THX-SHA256.txt
+.vs/
+*.user
+*.suo
+.env*

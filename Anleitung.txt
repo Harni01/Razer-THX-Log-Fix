@@ -1,0 +1,100 @@
+Razer THX Log Fix  ·  v0.1
+Inoffizielles Hilfsprogramm für Windows x64 mit .NET Framework 4.8
+Deutsch und Englisch  ·  EXE ohne digitale Signatur  ·  MIT-Lizenz
+
+WOFÜR IST DAS PROGRAMM GEDACHT?
+
+Bei der eigenständigen App THX Spatial Audio können sich sehr viele
+Info-Meldungen in der lokalen Datenbank ansammeln. Der Fix filtert
+einen bestimmten Aufruf in fünf bekannten Cache-Skripten. Warnungen
+und Fehler können weiterhin entstehen. Andere Schreibzugriffe sind
+möglich. Das Programm behebt keine Probleme mit Surround in Synapse.
+
+Die Referenzinstallation verwendete THX Spatial Audio 1.0.4.3 und
+RzAppEngine 1.14.0.0. Geprüft werden die tatsächlichen Skripte und
+das Cacheformat. Teste die Wiedergabe und deine Profile nach der Aktivierung.
+Es besteht keine Verbindung zu Razer oder THX als Herausgeber.
+
+SPRACHE EINSTELLEN
+
+Unter „Einstellungen“ → „Programmsprache“ auf „Deutsch“ oder „English“
+klicken. Bei englischer Anzeige findest du die Auswahl unter „Settings“.
+Du kannst THX dabei geöffnet lassen. Die Sprache wechselt sofort.
+
+Beim ersten Start verwendet das Tool Deutsch, wenn Windows auf Deutsch
+eingestellt ist, sonst Englisch. Die Auswahl wird für dein Benutzerkonto
+in %LOCALAPPDATA%\THX-Log-Fix\Community\language.txt gespeichert.
+Windows-Dialoge wie die Ordnerauswahl können der Systemsprache folgen.
+Die Ordnernamen bleiben gleich, damit Sicherungen in beiden Sprachen
+funktionieren. Die englische Anleitung heißt GUIDE.txt.
+
+ERSTER START
+
+1. ZIP in einen eigenen lokalen Ordner entpacken. THX_Log_Fix.exe
+   als normaler Benutzer starten. Beim Öffnen wird der Status geprüft.
+2. Wenn bereits „Fix ist aktiv“ angezeigt wird, ist keine weitere
+   Aktivierung nötig. Einmaliges Anwenden reicht in der Regel aus.
+   Nach Razer-Updates oder einem geleerten Cache erneut prüfen.
+3. Zum Ändern THX Spatial Audio und ggf. 7.1 Surround Sound über die
+   Symbole neben der Uhr ganz beenden. Im Tool „Aktualisieren“ wählen.
+   Die Apps bis zum Abschluss geschlossen lassen.
+4. Bei fünf erkannten Originalen „Fix aktivieren“ wählen. Zuerst werden
+   die fünf Skriptinhalte gesichert und geprüft. Bei unbekannter
+   Version abbrechen. Keine Dateien oder Prüfsummen von Hand ändern.
+5. THX neu starten. Wiedergabegerät, Raumklang und Profile testen.
+
+FILTER ZURÜCKNEHMEN
+
+Audio-Apps beenden, „Aktualisieren“ und „Fix entfernen“ wählen.
+Die geprüften Originalskripte werden in die lokalen Cache-Einträge
+eingesetzt. Den kompilierten Zusatzcache kann die App neu erzeugen.
+
+Bei aktivem Fix prüft das Programm nach dem Beenden der Audio-Apps die
+Filtersicherung automatisch. Wähle bei Bedarf „Aktualisieren“. Fehlende
+Originalskripte werden aus einer passenden älteren Sicherung übernommen
+oder aus bekannten Skripten im Speicher rekonstruiert. Nur wenn alle
+fünf SHA-256-Prüfsummen stimmen, wird „Fix entfernen“ freigeschaltet.
+
+Bestehende Dateien bleiben unangetastet. Bei einem Konflikt zeigt
+„Erneut versuchen“ den Fehler an. Behalte deine bisherigen Sicherungen.
+Die automatische Ergänzung betrifft nur den Filter.
+Bereits vorhandene Community-Sicherungen bleiben verwendbar.
+
+OPTIONAL ALTE PROTOKOLLE ENTFERNEN
+
+Für den Filter ist keine Bereinigung nötig. Vor Änderungen empfiehlt
+sich unter „Datenbank“ eine separate Sicherung in einem privaten Ordner.
+„Bereinigen“ entfernt auch ältere Warnungen und Fehler. Das Programm
+erstellt eine neue Datenbank, vergleicht die beibehaltenen Einträge
+und verschiebt die ursprüngliche Datenbank in die lokale Sicherung.
+Bei einer Unterbrechung kann eine manuelle Wiederherstellung nötig sein.
+
+Danach THX starten und alle wichtigen Einstellungen testen. Bei Problemen
+THX wieder schließen. Unter „Sicherungen“ den Stand vor der Bereinigung
+auswählen, prüfen und „Wiederherstellen“ wählen. Das ersetzt die gesamte
+Datenbank samt Anmeldedaten. Die gewählte lokale Sicherung wird zum
+aktiven Stand. Die bisherige Datenbank wird gesichert, sofern vorhanden.
+Über „Externe Kopie laden“ nur eigene, vertrauenswürdige Kopien auswählen.
+
+Erst „Auslagern“ auf ein anderes Laufwerk oder „Löschen“ der Sicherung
+gibt Speicherplatz auf dem ursprünglichen Laufwerk frei. Löschen ist
+endgültig. Eine separate private Kopie aufbewahren.
+
+DATENSCHUTZ
+
+Filtersicherung     %LOCALAPPDATA%\THX-Log-Fix\Community\Filter
+Datenbanksicherung  %LOCALAPPDATA%\THX-Log-Fix\Community\Sicherungen
+Diagnose            LogFix.log neben der EXE, kann lokale Pfade enthalten
+
+Datenbanken können Anmeldedaten enthalten. Keine Sicherungen, Logs,
+Cache-Dateien oder ungeschwärzten Bildschirmfotos veröffentlichen.
+Bei Problemen reichen zunächst App-Versionen, betroffene Komponente und
+eine anonymisierte Fehlermeldung. Das Tool übermittelt keine Diagnosedaten.
+
+LIZENZ
+
+Der Fix und seine Dokumentation stehen unter der MIT-Lizenz. Bei der
+Weitergabe von Kopien oder wesentlichen Teilen bitte den Copyright- und
+Lizenzhinweis aus LICENSE.txt beilegen. Die Lizenz gilt ausschließlich
+für dieses Hilfsprogramm und seine Dokumentation. Rechte an der Software
+und den Marken von Razer oder THX sind davon ausgenommen.
